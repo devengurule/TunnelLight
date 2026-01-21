@@ -1,0 +1,7 @@
+newmtl Concrete
+bump Concrete_Wall_012_normal.jpg
+disp Concrete_Wall_012_height.png
+map_Kd Concrete_Wall_012_basecolor.jpg
+Kd 1 1 1
+d 1
+
