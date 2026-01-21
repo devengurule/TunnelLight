@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/ManagerScene.unity
-    guid: 13b2a140796e3fc41a3bd778f391cadd
+    path: Assets/Scenes/Intro.unity
+    guid: 60435d896f6e4db4590c071d80439dcd
   - enabled: 1
     path: Assets/Scenes/TrainStop.unity
     guid: fe799ffbd1a5b1f47bf19298678607ba

@@ -583296,6 +583296,10 @@ PrefabInstance:
       propertyPath: teleportDistance
       value: 15.3
       objectReference: {fileID: 0}
+    - target: {fileID: 6538564473369678224, guid: f29bbef649c84d3459dcff4a6a634a94, type: 3}
+      propertyPath: teleportDistancePos
+      value: 15.3
+      objectReference: {fileID: 0}
     - target: {fileID: 7709681179684830566, guid: f29bbef649c84d3459dcff4a6a634a94, type: 3}
       propertyPath: m_LocalPosition.x
       value: 18.696
